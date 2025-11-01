@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+phidata
+groq
+yfinance
+duckduckgo-search
+httpx
+requests
